@@ -1,9 +1,13 @@
 * {
-  background-color: black;
-  color: blue;
+    background-color: black;
+    color: blue;
 }
 
 p {
-  background-color: brown;
-  color: aqua;
+    background-color: brown;
+    color: aqua;
+}
+
+div{
+    height: 200px;
 }
