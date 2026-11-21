@@ -33,9 +33,9 @@
     background-color: #4070f4;
     padding: 3px;
     margin-bottom: 10px;
-}
+    }
 
-.image .profile-img {
+    .image .profile-img {
     height: 100%;
     width: 100%;
     object-fit: cover;
@@ -50,11 +50,30 @@
     color: #333;
     }
 
-    .text-data .name{
-        font-size:22px;
-        font-width: 500;
+    .text-data .name {
+    font-size: 22px;
+    font-width: 500;
+    padding-bottom: 3px;
     }
-        .text-data .job{
-        font-size:15px;
-        font-width: 400;
+    .text-data .job {
+    font-size: 15px;
+    font-width: 400;
+    }
+
+    .media-buttons .link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 34px;
+    width: 34px;
+    border-radius: 50%;
+    background-color: #4070f4;
+    color: #fff;
+    text-decoration: none;
+    margin: 5px 10px;
+    font-size: 18px;
+    }
+
+    .media-buttons .icons {
+    display: inline-block;
     }
