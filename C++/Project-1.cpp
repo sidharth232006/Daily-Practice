@@ -11,9 +11,6 @@
 //     return 0;
 // }
 
-
-
-
 // #include <iostream>
 
 // int main()
@@ -33,25 +30,42 @@
 //     return 0;
 // }
 
-
-
-
 #include <iostream>
 
 int main()
 {
-    //integer (whole number)
-    int age =21;
-    int year =2026;
-    int days=7.5;
+    // integer (whole number)
+    int age = 21;
+    int year = 2026;
+    int days = 7.5;
 
-    //double (number including decima)
-    double price=10.99;
-    double gpa=7.6;
-    double temperature=24.9;
-    
-    std::cout << price <<'\n';
-    std::cout << year <<'\n';
+    // double (number including decima)
+    double price = 10.99;
+    double gpa = 7.6;
+    double temperature = 24.9;
+
+    // single character
+    char grade = 'A';
+    char initial = 'B';
+    char dollerSing= '$';
+
+    //boolean (true or false)
+    bool student = false;
+    bool power = true;
+    bool forSale = true;
+
+    //string (Objects that represents a sequence of text)
+    std::string name = "sidharth";
+    std::string day = "Friday";
+    std::string food = "pizza";
+    std::string address ="123 Fake St.";
+
+
+
+    // std::cout << name ;
+    std::cout << address ;
+
+
 
     return 0;
 }
