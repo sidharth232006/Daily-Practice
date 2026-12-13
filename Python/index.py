@@ -108,12 +108,26 @@ is_student= True
 # print(f"The Area of Rectangle is {volume_of_rectangle}cm².")
 # --------------------------------------------------------------
 
-item=input("what you like to order:")
-price=float(input(f"what is the price of {item}?:"))
-quantity=int(input(f"How many {item} you like to buy:"))
-total=price*quantity
+# item=input("what you like to order:")
+# price=float(input(f"what is the price of {item}?:"))
+# quantity=int(input(f"How many {item} you like to buy:"))
+# total=price*quantity
 
-print(f"You have bought {quantity} x {item}/s.")
-print(f"Your total is {total}")
+# print(f"You have bought {quantity} x {item}/s.")
+# print(f"Your total is {total}")
 
 # -----------------------------------------------------------------
+
+adjective1 = input("Enter an adjective (description): ")
+noun1 = input("Enter a noun (person, place, thing): ")
+adjective2 = input("Enter an adjective (description): ")
+verb1 = input("Enter a verb ending with'ing':")
+adjective3 = input("Enter an adjective (description): ")
+
+print(f"Today i went to a {adjective1} zoo.")
+print(f"In an exhibit, I saw a {noun1}")
+print(f"{noun1} was {adjective2} and {verb1}")
+print(f"I was {adjective3}")
+
+# --------------------------------------------------------------------
+
