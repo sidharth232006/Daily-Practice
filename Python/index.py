@@ -1,12 +1,12 @@
-# # this is my first coment
+# this is my first coment
 
-# # print("my name is sidharth")
-# # print("i like pizza")
-# # print("but this time pizza is littel bit specy")
+# print("my name is sidharth")
+# print("i like pizza")
+# print("but this time pizza is littel bit specy")
 
 
 
-# #Strings
+# Strings
 # first_name= "Sidharth"
 # food= "pineapple"
 # email= "sidharth2326@gmail.com"
