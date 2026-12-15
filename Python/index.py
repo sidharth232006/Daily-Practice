@@ -171,34 +171,35 @@
 
 operator =input("Enter an operator (+ - * / **):")
 
-if operator == "+":
-    num1 =float(input("Enter the 1st number:"))
-    num2 = float(input("Enter the 2nd number:"))
-    result = num1 + num2
-    print(f"The Sum of two numbers is: {result}")
+if operator in ["+","-","*","/","**"]:
+    if operator == "+":
+        num1 =float(input("Enter the 1st number:"))
+        num2 = float(input("Enter the 2nd number:"))
+        result = num1 + num2
+        print(f"The Sum of two numbers is: {result}")
 
-elif operator == "-":
-    num1 =float(input("Enter the 1st number:"))
-    num2 = float(input("Enter the 2nd number:"))
-    result = num1  - num2
-    print(f"The Minus of two numbers is: {result}")
+    elif operator == "-":
+        num1 =float(input("Enter the 1st number:"))
+        num2 = float(input("Enter the 2nd number:"))
+        result = num1  - num2
+        print(f"The Minus of two numbers is: {result}")
 
-elif operator =="*":
-    num1 =float(input("Enter the 1st number:"))
-    num2 = float(input("Enter the 2nd number:"))
-    result = num1 * num2
-    print(f"The Multipication of two numbers is: {result}")
+    elif operator =="*":
+        num1 =float(input("Enter the 1st number:"))
+        num2 = float(input("Enter the 2nd number:"))
+        result = num1 * num2
+        print(f"The Multipication of two numbers is: {result}")
 
-elif operator =="/":
-    num1 =float(input("Enter the 1st number:"))
-    num2 = float(input("Enter the 2nd number:"))
-    result=num1/num2
-    print(f"The Division of two numbers is: {result}")
+    elif operator =="/":
+        num1 =float(input("Enter the 1st number:"))
+        num2 = float(input("Enter the 2nd number:"))
+        result=num1/num2
+        print(f"The Division of two numbers is: {result}")
 
-elif operator =="**":
-    num1 =float(input("Enter the number:"))
-    result=num1**2
-    print(f"The square of numbers {num1} is: {result}")
-    
+    else: 
+        num1 =float(input("Enter the number:"))
+        result=num1**2
+        print(f"The square of numbers {num1} is: {result}")
+
 else:
     print("You Enter The Wrong Operator")
